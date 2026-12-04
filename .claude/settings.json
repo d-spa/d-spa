@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd /tmp && python3 /mnt/project-files/x-koushi/xapi.py post)"
+    ]
+  }
+}
