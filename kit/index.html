@@ -253,7 +253,7 @@ section.bare{padding:40px 0 48px;border-bottom:1px solid var(--line)}
 document.getElementById('f').addEventListener('submit',function(e){
   e.preventDefault();var fd=new FormData(this),lines=[],sns=fd.getAll('SNS').join('、');
   ['店名','お名前','地域','Instagram'].forEach(function(k){lines.push(k+'：'+(fd.get(k)||''))});
-  lines.push('使っているもの：'+sns);lines.push('ひとこと：'+(fd.get('ひとこと')||''));
+  lines.push('使っているもの：'+sns);lines.push('ひとこと：'+(fd.get('ひとこと')||''));var src=new URLSearchParams(location.search).get('src');if(src)lines.push('どこから：'+src);
   location.href='mailto:kit@d-spa.jp?subject='+encodeURIComponent('投稿キット モニター申込（'+fd.get('店名')+'）')+'&body='+encodeURIComponent(lines.join('\n'));
 });
 </script>
