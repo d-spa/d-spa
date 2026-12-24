@@ -232,6 +232,7 @@ section.bare{padding:40px 0 48px;border-bottom:1px solid var(--line)}
         <label class="c"><input type="checkbox" name="SNS" value="ホットペッパー">ホットペッパー</label>
         <label class="c"><input type="checkbox" name="SNS" value="Muse">Muse</label>
       </fieldset>
+      <label>紹介コード（あれば）<input name="紹介コード" id="refcode" autocomplete="off"></label>
       <label>ひとこと（あれば）<textarea name="ひとこと" rows="3"></textarea></label>
       <button class="btn" type="submit">メールアプリで送る</button>
       <p class="note">ボタンを押すとメールアプリが開き、入力した内容が入ります。そのまま送ってください。届かないときは <a href="mailto:kit@d-spa.jp">kit@d-spa.jp</a> へ直接どうぞ。いただいた内容は、モニターのご連絡にだけ使い、ほかの会社や人に渡すことはありません。</p>
@@ -250,10 +251,11 @@ section.bare{padding:40px 0 48px;border-bottom:1px solid var(--line)}
 </main>
 <footer><div class="wrap"><div>運営：D-SPA</div><div>© D-SPA</div></div></footer>
 <script>
+(function(){var r=new URLSearchParams(location.search).get('src');if(r&&r.indexOf('ref_')===0)document.getElementById('refcode').value=r;})();
 document.getElementById('f').addEventListener('submit',function(e){
   e.preventDefault();var fd=new FormData(this),lines=[],sns=fd.getAll('SNS').join('、');
   ['店名','お名前','地域','Instagram'].forEach(function(k){lines.push(k+'：'+(fd.get(k)||''))});
-  lines.push('使っているもの：'+sns);lines.push('ひとこと：'+(fd.get('ひとこと')||''));var src=new URLSearchParams(location.search).get('src');if(src)lines.push('どこから：'+src);
+  lines.push('使っているもの：'+sns);lines.push('ひとこと：'+(fd.get('ひとこと')||''));var src=new URLSearchParams(location.search).get('src');if(src)lines.push('どこから：'+src);if(fd.get('紹介コード'))lines.push('紹介コード：'+fd.get('紹介コード'));
   location.href='mailto:kit@d-spa.jp?subject='+encodeURIComponent('投稿キット モニター申込（'+fd.get('店名')+'）')+'&body='+encodeURIComponent(lines.join('\n'));
 });
 </script>
