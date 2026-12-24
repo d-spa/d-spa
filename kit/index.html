@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>投稿キット モニター募集｜各SNS投稿のDXツール｜D-SPA</title>
+<meta name="description" content="サロンのSNS投稿文を毎月まとめてお届けする投稿キット。無料で使ってみていただけるエステ・リラクゼーションサロンを3店募集しています。">
+<link rel="canonical" href="https://d-spa.jp/kit/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="D-SPA">
+<meta property="og:title" content="投稿キット モニター募集（無料）">
+<meta property="og:description" content="サロンのSNS投稿文を毎月まとめてお届けする「各SNS投稿のDXツール」。無料モニターを3店募集しています。">
+<meta property="og:url" content="https://d-spa.jp/kit/">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700&family=Zen+Old+Mincho:wght@600&display=swap">
+<style>
+:root{
+  --bg:#f6f4ef; --surface:#ffffff; --fg:#1f2a2c; --muted:#5f6b6c; --line:#dfe3e0;
+  --accent:#1f8c86; --accent-soft:#dcefed; --on-accent:#ffffff;
+  --body:"Zen Kaku Gothic New",system-ui,"Hiragino Sans","Noto Sans JP","PingFang SC","Microsoft YaHei",sans-serif;
+  --display:"Zen Old Mincho","Hiragino Mincho ProN","Noto Serif JP","Songti SC",serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#121818; --surface:#1a2222; --fg:#e6ecea; --muted:#9aa8a6; --line:#2c3837;
+  --accent:#5cc4bd; --accent-soft:#1d3433; --on-accent:#0f1515; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121818; --surface:#1a2222; --fg:#e6ecea; --muted:#9aa8a6; --line:#2c3837;
+  --accent:#5cc4bd; --accent-soft:#1d3433; --on-accent:#0f1515; color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.85}
+img{display:block;width:100%;height:auto}
+a{color:var(--accent)}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px}
+header.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+header.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:52px}
+.logo{font-family:var(--display);letter-spacing:.12em;font-size:1rem}
+.langs{display:flex;gap:4px;flex-wrap:wrap}
+.langs button{font:inherit;font-size:.8rem;border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:2px 10px;cursor:pointer}
+.langs button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.hero{position:relative}
+.hero img{aspect-ratio:4/5;object-fit:cover;max-height:88vh}
+.hero .cap{position:absolute;inset:auto 0 0 0;padding:48px 16px 28px;background:linear-gradient(transparent,rgba(0,0,0,.6));color:#fff}
+.hero h1{font-family:var(--display);font-size:clamp(1.6rem,6vw,2.4rem);line-height:1.35;margin:0 0 6px;text-wrap:balance}
+.hero p{margin:0 0 16px;font-size:.95rem}
+.btn{display:inline-block;text-decoration:none;background:var(--accent);color:var(--on-accent);border-radius:999px;padding:10px 24px;font-weight:700}
+.btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+h2{font-family:var(--display);font-size:1.45rem;line-height:1.45;margin:0 0 20px;text-wrap:balance}
+p{margin:0 0 14px}
+.round{border-radius:12px;overflow:hidden}
+.flow{display:grid;gap:28px}
+.step{display:grid;gap:12px}
+.step .num{font-family:var(--display);color:var(--accent);font-size:.95rem}
+.step h3{margin:0;font-size:1.1rem}
+.step p{margin:0;color:var(--muted)}
+.price{display:grid;gap:12px}
+.course{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.course .name{font-family:var(--display);font-weight:500;font-size:1.7rem;letter-spacing:.04em;line-height:1.2;margin:0 0 4px}
+.course .sub{color:var(--muted);font-size:.9rem}
+.course .yen{font-family:var(--display);font-size:1.4rem;margin-top:6px;font-variant-numeric:tabular-nums}
+.note{color:var(--muted);font-size:.9rem}
+.person{display:grid;gap:14px;margin-bottom:28px}
+.person img{max-width:280px}
+.person .who{font-weight:700;font-size:1.1rem}
+.photo-wait{max-width:280px;aspect-ratio:4/5;border:1px dashed var(--line);border-radius:12px;display:grid;place-items:center;color:var(--muted);font-size:.85rem}
+dl.faq{margin:0}
+.faq dt{font-weight:700;margin-top:18px}
+.faq dd{margin:4px 0 0;color:var(--muted)}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+footer{padding:32px 0 48px;color:var(--muted);font-size:.85rem;text-align:center}
+@media (min-width:640px){
+  .step{grid-template-columns:240px 1fr;align-items:center}
+  .person{grid-template-columns:200px 1fr;align-items:start}
+}
+
+.pairs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.pair{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px}
+.pair h3{font-family:var(--display);font-size:1.05rem;margin:0 0 4px;color:var(--accent)}
+.pair p{font-size:.85rem;color:var(--muted);margin:0;line-height:1.7}
+.course.sig{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.course .tag{display:inline-block;font-size:.72rem;background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:2px 10px;margin-bottom:6px}
+@media (min-width:720px){.pairs{grid-template-columns:repeat(3,1fr)}}
+.notes{margin:12px 0 0;padding-left:1.2em;color:var(--muted);font-size:.9rem}
+.notes li{margin:4px 0}
+
+/* layout v2: scannable salon page */
+section.alt{background:var(--surface)}
+section.bare{border-bottom:0;padding:40px 0 0}
+.kicker{font-size:.72rem;letter-spacing:.22em;color:var(--accent);font-weight:700;margin-bottom:6px}
+h2{font-size:clamp(1.5rem,5.4vw,1.9rem)}
+p.lead{font-family:var(--display);font-size:1.12rem;line-height:1.9;color:var(--fg)}
+.facts{background:var(--accent);color:var(--on-accent)}
+.facts .wrap{display:grid;grid-template-columns:1fr 1fr;gap:1px;padding:0}
+.fact{padding:16px 14px;text-align:center;background:var(--accent);box-shadow:0 0 0 .5px color-mix(in srgb,var(--on-accent) 25%,transparent)}
+.fact b{display:block;font-family:var(--display);font-size:1.25rem;line-height:1.3}
+.fact span{display:block;font-size:.78rem;opacity:.9;line-height:1.5;margin-top:2px}
+@media (min-width:720px){.facts .wrap{grid-template-columns:repeat(4,1fr)}}
+blockquote.host{margin:24px 0;padding:4px 0 4px 16px;border-left:3px solid var(--accent);font-family:var(--display);font-size:1.02rem;line-height:1.9}
+.info,.box{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-top:18px}
+section.alt .info,section.alt .box{background:var(--bg)}
+section:not(.alt) .info,section:not(.alt) .box{background:var(--surface)}
+.info h4,.box h4{margin:0 0 6px;font-size:.95rem;color:var(--accent)}
+.box p{margin:0;font-size:.92rem;color:var(--muted)}
+ul.ticks{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:.92rem}
+ul.ticks li{position:relative;padding-left:1.3em;line-height:1.7}
+ul.ticks li::before{content:"";position:absolute;left:0;top:.62em;width:.5em;height:.5em;border-radius:50%;background:var(--accent)}
+.step .num{display:flex;align-items:baseline;gap:10px;margin-bottom:2px}
+.step .num span{font-size:1.6rem;line-height:1;font-family:var(--display);color:var(--accent)}
+.step .num em{font-style:normal;font-size:.8rem;font-weight:700;background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:1px 10px}
+.step h3{font-family:var(--display);font-size:1.2rem;margin:2px 0 6px}
+.extras{grid-column:1/-1;display:grid;gap:0}
+@media (min-width:640px){.extras{grid-template-columns:1fr 1fr;gap:12px}.extras .box{margin-top:6px}}
+.role{color:var(--accent);font-size:.9rem;font-weight:700;margin:-2px 0 10px}
+h4.career{margin:16px 0 8px;font-size:.92rem}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;padding:14px 28px 14px 0;font-weight:700;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:10px;font-size:1.3rem;color:var(--accent);font-weight:400}
+.faq details[open] summary::after{content:"−"}
+.faq details p{margin:0 0 14px;color:var(--muted)}
+section.closing{text-align:center;border-bottom:0}
+section.closing .cta{justify-content:center}
+.person .who{font-family:var(--display);font-size:1.4rem;margin:0 0 2px}
+.faq.fold{border-top:1px solid var(--line)}
+.faq.fold summary{color:var(--accent)}
+.faq.fold details ul.ticks{margin:0 0 16px}
+
+.subh{font-family:var(--display);font-size:1.15rem;margin:20px 0 10px}
+.four{display:grid;gap:10px}
+.promise{display:flex;gap:14px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:14px}
+.promise .dw{font-family:var(--display);font-weight:700;letter-spacing:.06em;color:var(--accent);min-width:7.2em;font-size:.95rem;padding-top:2px}
+.promise h4{margin:0 0 2px;font-size:1rem}
+.promise p{margin:0;font-size:.88rem;color:var(--muted);line-height:1.7}
+.plead{margin:22px 0 0}
+@media (max-width:420px){.promise{flex-direction:column;gap:4px}.promise .dw{min-width:0}}
+
+.logo{white-space:nowrap;text-decoration:none;color:var(--fg)}
+.logo .pre{font-size:.75em;opacity:.75;letter-spacing:.14em}
+.langs a{font-size:.8rem;border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:2px 10px;text-decoration:none}
+.langs a[aria-current]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+@media (max-width:400px){.logo .pre{display:block;font-size:.6rem;letter-spacing:.2em;line-height:1}.logo{font-size:.85rem;letter-spacing:.06em}.langs{flex-wrap:nowrap;gap:3px}.langs a{padding:1px 6px;font-size:.72rem}}
+ol.book{margin:0;padding-left:1.4em;display:grid;gap:8px}
+.more{display:inline-block;margin-top:14px}
+.doc h1{font-family:var(--display);font-size:1.6rem;margin:32px 0 8px}
+.doc h2{margin-top:28px;margin-bottom:10px;font-size:1.2rem}
+.doc ul{margin:0;padding-left:1.2em;display:grid;gap:6px}
+.doc li.plain{list-style:none;margin-left:-1.2em}
+table.legal{width:100%;border-collapse:collapse;font-size:.92rem}
+table.legal th,table.legal td{border-top:1px solid var(--line);padding:10px 6px;text-align:left;vertical-align:top}
+table.legal th{width:34%;font-weight:700}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center;margin-bottom:10px}
+footer a{color:var(--muted)}
+.stores{display:grid;gap:12px}
+.store{display:block;text-decoration:none;color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.store .n{font-family:var(--display);font-size:1.2rem;letter-spacing:.08em}
+.store .s{color:var(--muted);font-size:.9rem}
+</style>
+<style>
+h1.t{font-family:var(--display);font-size:clamp(1.6rem,6vw,2.2rem);line-height:1.4;margin:0 0 14px;text-wrap:balance}
+section.bare{padding:40px 0 48px;border-bottom:1px solid var(--line)}
+.form{display:grid;gap:14px}
+.form label{display:grid;gap:4px;font-weight:700;font-size:.92rem}
+.form input,.form textarea{font:inherit;font-weight:400;border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:8px;padding:10px 12px}
+.form fieldset{border:1px solid var(--line);border-radius:8px;padding:8px 12px;display:flex;flex-wrap:wrap;gap:6px 16px}
+.form legend{font-weight:700;font-size:.92rem;padding:0 4px}
+.form label.c{display:flex;gap:6px;align-items:center;font-weight:400}
+.form button{border:0;cursor:pointer;font:inherit;font-weight:700;justify-self:start}
+</style>
+<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zbfhl6y3ha");</script>
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <a class="logo" href="/">D-SPA</a>
+</div></header>
+<main>
+  <section class="bare"><div class="wrap">
+    <div class="kicker">モニター募集（無料）</div>
+    <h1 class="t">サロンのSNS投稿を、<br>毎月ひとつのキットに。</h1>
+    <p class="lead">投稿キットは、Instagram を中心に、Googleマップ・LINE などの投稿文を毎月まとめてお届けする「各SNS投稿のDXツール」です。いま、無料で使ってみていただけるサロンさまを募集しています。</p>
+    <div class="cta"><a class="btn" href="#apply">モニターに申し込む</a></div>
+  </div></section>
+
+  <section><div class="wrap">
+    <h2>キットに入っているもの</h2>
+    <ul class="ticks">
+      <li>毎月1回の質問：お休みや営業時間の変更、新しいメニュー、推したいこと（「おまかせ」でも大丈夫です）</li>
+      <li>その月の投稿の下書き：本文・ハッシュタグ・投稿日の目安を、1つのページにまとめてお届けします（月12本ほどが目安）</li>
+      <li>SNSごとの欄：Instagram の本文のほか、Googleマップ用・LINE用の短い文も付けます</li>
+      <li>業界のNG言葉チェック：エステ・リラクゼーションの投稿で使うと危ない言い方（体が変わると約束するような言葉など）を、お届けの前に点検します</li>
+      <li>運営からのお知らせ：SNSの規約の変更やアカウント制限の報告など、知っておくとよいことをキットの上に出します</li>
+      <li>外国語：英語・中国語（簡体）・韓国語の本文も付けられます（モニター中は無料）</li>
+    </ul>
+  </div></section>
+
+  <section class="alt"><div class="wrap">
+    <h2>使い方</h2>
+    <ol class="book">
+      <li>下のフォームから申し込む</li>
+      <li>最初に、お店のこと・使ってよい写真を教えていただく（写真はメールか Google ドライブの共有で）</li>
+      <li>毎月、キットのページのリンクが届く</li>
+      <li>投稿したい文をコピーして、お店のアカウントから投稿する</li>
+    </ol>
+    <div class="box"><h4>Meta の「Muse」を使っているお店へ</h4><p>Muse で投稿したあとにアカウントが制限されたという報告があります（原因は未確認）。そのため、いまはご自分でのコピーと投稿をおすすめしています。それでも Muse を使いたいお店には、キットの文を Muse に読ませる「つなぎ方の手引き」を無料でお渡しします（使うかどうかはお店のご判断です）。</p></div>
+  </div></section>
+
+  <section><div class="wrap">
+    <h2>モニターの決まり</h2>
+    <table class="legal">
+      <tr><th>募集</th><td>3店（定員になりしだい締め切ります。申込みが多いときはこちらで選ばせていただき、結果はメールでお知らせします）</td></tr>
+      <tr><th>期間</th><td>3か月</td></tr>
+      <tr><th>費用</th><td>0円</td></tr>
+      <tr><th>お願いすること</th><td>月1回の質問へのお返事／使いごこちのひとこと（月1回、短くて大丈夫です）／できれば（任意）、SNSから来た予約・問い合わせのおおよその数</td></tr>
+      <tr><th>モニターのあと</th><td>途中でやめることもできます。続けるかどうかはお店が決めます。自動で有料になることはありません。続ける場合の料金は、モニターの間にお知らせします。</td></tr>
+      <tr><th>対象</th><td>個人や少人数のエステ・リラクゼーションサロン。医療行為や性的なサービスを行うお店はお受けしていません。</td></tr>
+    </table>
+    <div class="box"><h4>お約束できないこと</h4><p>フォロワーや予約が増えることはお約束しません。いつ・どれを投稿するかはお店が決め、文と写真の最後の確認もお店でお願いします。</p></div>
+  </div></section>
+
+  <section class="alt" id="apply"><div class="wrap">
+    <h2>モニターに申し込む</h2>
+    <form id="f" class="form">
+      <label>お店の名前<input name="店名" required></label>
+      <label>ご担当のお名前<input name="お名前" required></label>
+      <label>地域（都道府県）<input name="地域" required></label>
+      <label>お店の Instagram（あれば）<input name="Instagram" placeholder="@"></label>
+      <fieldset><legend>いま使っているもの</legend>
+        <label class="c"><input type="checkbox" name="SNS" value="Instagram">Instagram</label>
+        <label class="c"><input type="checkbox" name="SNS" value="Googleマップ">Googleマップ</label>
+        <label class="c"><input type="checkbox" name="SNS" value="LINE公式">LINE公式</label>
+        <label class="c"><input type="checkbox" name="SNS" value="ホットペッパー">ホットペッパー</label>
+        <label class="c"><input type="checkbox" name="SNS" value="Muse">Muse</label>
+      </fieldset>
+      <label>ひとこと（あれば）<textarea name="ひとこと" rows="3"></textarea></label>
+      <button class="btn" type="submit">メールアプリで送る</button>
+      <p class="note">ボタンを押すとメールアプリが開き、入力した内容が入ります。そのまま送ってください。届かないときは <a href="mailto:kit@d-spa.jp">kit@d-spa.jp</a> へ直接どうぞ。いただいた内容は、モニターのご連絡にだけ使い、ほかの会社や人に渡すことはありません。</p>
+    </form>
+  </div></section>
+
+  <section><div class="wrap">
+    <h2>よくある質問</h2>
+    <div class="faq">
+      <details><summary>本当に無料ですか？</summary><p>モニターの3か月は0円です。カードの登録もありません。</p></details>
+      <details><summary>投稿は自動でされますか？</summary><p>いいえ。キットは下書きをお届けするもので、投稿はお店のアカウントからご自分でしていただきます。</p></details>
+      <details><summary>文はどうやって作っていますか？</summary><p>下書きづくりにAIを使い、業界のNG言葉をチェックしてからお届けします。最後の確認はお店でお願いします。</p></details>
+      <details><summary>写真はどうなりますか？</summary><p>お店からいただいた写真だけを使います。お客さまの顔が写った写真や、お店の住所が分かる写真は、投稿には使わないようおすすめしています。</p></details>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap"><div>運営：D-SPA</div><div>© D-SPA</div></div></footer>
+<script>
+document.getElementById('f').addEventListener('submit',function(e){
+  e.preventDefault();var fd=new FormData(this),lines=[],sns=fd.getAll('SNS').join('、');
+  ['店名','お名前','地域','Instagram'].forEach(function(k){lines.push(k+'：'+(fd.get(k)||''))});
+  lines.push('使っているもの：'+sns);lines.push('ひとこと：'+(fd.get('ひとこと')||''));
+  location.href='mailto:kit@d-spa.jp?subject='+encodeURIComponent('投稿キット モニター申込（'+fd.get('店名')+'）')+'&body='+encodeURIComponent(lines.join('\n'));
+});
+</script>
+</body>
+</html>
