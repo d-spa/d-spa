@@ -232,6 +232,16 @@ section.bare{padding:40px 0 48px;border-bottom:1px solid var(--line)}
         <label class="c"><input type="checkbox" name="SNS" value="ホットペッパー">ホットペッパー</label>
         <label class="c"><input type="checkbox" name="SNS" value="Muse">Muse</label>
       </fieldset>
+      <fieldset><legend>集客の情報をよく見る所（いくつでも）</legend>
+        <label class="c"><input type="checkbox" name="情報" value="Google検索">Google検索</label>
+        <label class="c"><input type="checkbox" name="情報" value="YouTube">YouTube</label>
+        <label class="c"><input type="checkbox" name="情報" value="Instagram">Instagram</label>
+        <label class="c"><input type="checkbox" name="情報" value="Threads">Threads</label>
+        <label class="c"><input type="checkbox" name="情報" value="X">X</label>
+        <label class="c"><input type="checkbox" name="情報" value="note">note</label>
+        <label class="c"><input type="checkbox" name="情報" value="Facebook">Facebook</label>
+        <label class="c"><input type="checkbox" name="情報" value="セミナー・知り合い">セミナー・知り合い</label>
+      </fieldset>
       <label>紹介コード（あれば）<input name="紹介コード" id="refcode" autocomplete="off"></label>
       <label>ひとこと（あれば）<textarea name="ひとこと" rows="3"></textarea></label>
       <button class="btn" type="submit">メールアプリで送る</button>
@@ -255,7 +265,7 @@ section.bare{padding:40px 0 48px;border-bottom:1px solid var(--line)}
 document.getElementById('f').addEventListener('submit',function(e){
   e.preventDefault();var fd=new FormData(this),lines=[],sns=fd.getAll('SNS').join('、');
   ['店名','お名前','地域','Instagram'].forEach(function(k){lines.push(k+'：'+(fd.get(k)||''))});
-  lines.push('使っているもの：'+sns);lines.push('ひとこと：'+(fd.get('ひとこと')||''));var src=new URLSearchParams(location.search).get('src');if(src)lines.push('どこから：'+src);if(fd.get('紹介コード'))lines.push('紹介コード：'+fd.get('紹介コード'));
+  lines.push('使っているもの：'+sns);lines.push('集客の情報を見る所：'+fd.getAll('情報').join('、'));lines.push('ひとこと：'+(fd.get('ひとこと')||''));var src=new URLSearchParams(location.search).get('src');if(src)lines.push('どこから：'+src);if(fd.get('紹介コード'))lines.push('紹介コード：'+fd.get('紹介コード'));
   location.href='mailto:kit@d-spa.jp?subject='+encodeURIComponent('投稿キット モニター申込（'+fd.get('店名')+'）')+'&body='+encodeURIComponent(lines.join('\n'));
 });
 </script>
