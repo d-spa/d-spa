@@ -163,7 +163,9 @@ section.bare{padding:40px 0 48px;border-bottom:1px solid var(--line)}
 .form input,.form textarea{font:inherit;font-weight:400;border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:8px;padding:10px 12px}
 .form fieldset{border:1px solid var(--line);border-radius:8px;padding:8px 12px;display:flex;flex-wrap:wrap;gap:6px 16px}
 .form legend{font-weight:700;font-size:.92rem;padding:0 4px}
-.form label.c{display:flex;gap:6px;align-items:center;font-weight:400}
+.form label.c{display:flex;gap:8px;align-items:center;font-weight:400;min-height:44px;padding-right:4px}
+.form label.c input{width:22px;height:22px;margin:0;flex:none}
+.form select{font:inherit;font-weight:400;border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:8px;padding:10px 12px}
 .form button{border:0;cursor:pointer;font:inherit;font-weight:700;justify-self:start}
 </style>
 <script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zbfhl6y3ha");</script>
@@ -176,7 +178,7 @@ section.bare{padding:40px 0 48px;border-bottom:1px solid var(--line)}
   <section class="bare"><div class="wrap">
     <div class="kicker">モニター募集（無料）</div>
     <h1 class="t">SNSからの予約を、<br>数えて、良くしていく。</h1>
-    <p class="lead">発信は、お客さまに来ていただくためのもの。投稿キットは、Instagram・Googleマップ・LINE などの投稿の下書きを毎月お届けし、SNSから来た予約・問い合わせの数をお店と一緒に数えて、各SNSの調べをもとに書き方を毎月見直します。お店がすることは、月1回の質問に答えることと、予約のときに「何を見て来られたか」を残すことだけ。いま、無料で使ってみていただけるサロンさまを募集しています。</p>
+    <p class="lead">発信は、お客さまに来ていただくためのもの。投稿キットは、Instagram・Googleマップ・LINE などの投稿の下書きを毎月お届けし、SNSから来た予約・問い合わせの数をお店と一緒に数えて、各SNSの調べをもとに書き方を毎月見直します。お店に主にお願いするのは、月1回の質問に答えることと、予約のときに「何を見て来られたか」を残すこと。いま、無料で使ってみていただけるサロン・治療院さまを募集しています。</p>
     <div class="cta"><a class="btn" href="#apply">モニターに申し込む</a></div>
   </div></section>
 
@@ -221,14 +223,17 @@ section.bare{padding:40px 0 48px;border-bottom:1px solid var(--line)}
   <section class="alt" id="apply"><div class="wrap">
     <h2>モニターに申し込む</h2>
     <form id="f" class="form">
-      <label>お店の名前<input name="店名" required></label>
-      <label>ご担当のお名前<input name="お名前" required></label>
-      <label>地域（都道府県）<input name="地域" required></label>
+      <label>お店の名前（必須）<input name="店名" required></label>
+      <label>ご担当のお名前（必須）<input name="お名前" required></label>
+      <label>お店の種類（必須）<select name="業種" required><option value="">選んでください</option><option>エステ</option><option>リラクゼーション</option><option>整体・整骨院</option><option>鍼灸</option><option>その他</option></select></label>
+      <label>地域（都道府県・必須）<input name="地域" required></label>
       <label>お店の Instagram（あれば）<input name="Instagram" placeholder="@"></label>
       <fieldset><legend>いま使っているもの</legend>
         <label class="c"><input type="checkbox" name="SNS" value="Instagram">Instagram</label>
         <label class="c"><input type="checkbox" name="SNS" value="Googleマップ">Googleマップ</label>
         <label class="c"><input type="checkbox" name="SNS" value="LINE公式">LINE公式</label>
+        <label class="c"><input type="checkbox" name="SNS" value="Threads">Threads</label>
+        <label class="c"><input type="checkbox" name="SNS" value="Facebook">Facebook</label>
         <label class="c"><input type="checkbox" name="SNS" value="ホットペッパー">ホットペッパー</label>
         <label class="c"><input type="checkbox" name="SNS" value="Muse">Muse</label>
       </fieldset>
@@ -245,7 +250,9 @@ section.bare{padding:40px 0 48px;border-bottom:1px solid var(--line)}
       <label>紹介コード（あれば）<input name="紹介コード" id="refcode" autocomplete="off"></label>
       <label>ひとこと（あれば）<textarea name="ひとこと" rows="3"></textarea></label>
       <button class="btn" type="submit">メールアプリで送る</button>
-      <p class="note">ボタンを押すとメールアプリが開き、入力した内容が入ります。そのまま送ってください。届かないときは <a href="mailto:kit@d-spa.jp">kit@d-spa.jp</a> へ直接どうぞ。いただいた内容は、モニターのご連絡にだけ使い、ほかの会社や人に渡すことはありません。</p>
+      <button class="btn ghost" type="button" id="copy" style="background:transparent;color:var(--accent);border:1px solid var(--accent)">メールアプリが開かないとき：内容をコピー</button>
+      <p class="note" id="copied" hidden>コピーしました。お使いのメールに貼り付けて kit@d-spa.jp へ送ってください。</p>
+      <p class="note">ボタンを押すとメールアプリが開き、入力した内容が入ります。そのまま送ってください。数日のうちに kit@d-spa.jp からメールでお返事します。届かないときは <a href="mailto:kit@d-spa.jp">kit@d-spa.jp</a> へ直接どうぞ。いただいた内容は、モニターのご連絡にだけ使い、ほかの会社や人に渡すことはありません。</p>
     </form>
   </div></section>
 
@@ -255,19 +262,27 @@ section.bare{padding:40px 0 48px;border-bottom:1px solid var(--line)}
       <details><summary>本当に無料ですか？</summary><p>モニターの3か月は0円です。カードの登録もありません。</p></details>
       <details><summary>投稿は自動でされますか？</summary><p>いいえ。キットは下書きをお届けするもので、投稿はお店のアカウントからご自分でしていただきます。</p></details>
       <details><summary>文はどうやって作っていますか？</summary><p>下書きづくりにAIを使い、お店が決めた「使わない言葉」を点検してからお届けします。最後の確認はお店でお願いします。</p></details>
+      <details><summary>実績はありますか？</summary><p>2026年12月に始めたばかりで、まだお見せできる数字はありません。運営する側の代々木のサロンでも使っていて、SNSから来た予約を数え始めています。数字が出てきたら、このページで正直にお伝えします。</p></details>
       <details><summary>写真はどうなりますか？</summary><p>お店からいただいた写真だけを使います。お客さまの顔が写った写真や、お店の住所が分かる写真は、投稿には使わないようおすすめしています。</p></details>
     </div>
   </div></section>
-<section><div class="wrap"><h2>読みもの</h2><ul class="ticks"><li><a href="/kit/yoyaku-kazoekata/">サロン・治療院のSNS集客、「予約の数」の数え方</a></li></ul></div></section>
+<section><div class="wrap"><h2>読みもの</h2><ul class="ticks"><li><a href="/kit/yoyaku-kazoekata/">サロン・治療院のSNS集客、「予約の数」の数え方</a></li><li><a href="/kit/yoyaku-michi/">SNSのプロフィールに「予約への道」を置く</a></li><li><a href="/kit/kuchikomi-henji/">Googleマップの口コミへの返事：書き方と例文</a></li><li><a href="/kit/threads-kakiwake/">InstagramとThreads、同じ話をどう書き分けるか</a></li><li><a href="/kit/line-haishin/">LINE公式アカウント：配信の頻度と無料の範囲</a></li><li><a href="/kit/gbp-hajime/">Googleマップ（ビジネスプロフィール）で最初にやること</a></li><li><a href="/kit/jibun-iriguchi/">予約サイトだけに頼らない、自分の予約の入口の作り方</a></li></ul></div></section>
 </main>
 <footer><div class="wrap"><div>運営：D-SPA</div><div>© D-SPA</div></div></footer>
 <script>
 (function(){var r=new URLSearchParams(location.search).get('src');if(r&&r.indexOf('ref_')===0)document.getElementById('refcode').value=r;})();
+function body(){var f=document.getElementById('f'),fd=new FormData(f),lines=[];
+  ['店名','お名前','業種','地域','Instagram'].forEach(function(k){lines.push(k+'：'+(fd.get(k)||''))});
+  lines.push('使っているもの：'+fd.getAll('SNS').join('、'));lines.push('集客の情報を見る所：'+fd.getAll('情報').join('、'));lines.push('ひとこと：'+(fd.get('ひとこと')||''));var src=new URLSearchParams(location.search).get('src');if(src)lines.push('どこから：'+src);if(fd.get('紹介コード'))lines.push('紹介コード：'+fd.get('紹介コード'));
+  return {subject:'投稿キット モニター申込（'+(fd.get('店名')||'')+'）',text:lines.join('\n')};}
 document.getElementById('f').addEventListener('submit',function(e){
-  e.preventDefault();var fd=new FormData(this),lines=[],sns=fd.getAll('SNS').join('、');
-  ['店名','お名前','地域','Instagram'].forEach(function(k){lines.push(k+'：'+(fd.get(k)||''))});
-  lines.push('使っているもの：'+sns);lines.push('集客の情報を見る所：'+fd.getAll('情報').join('、'));lines.push('ひとこと：'+(fd.get('ひとこと')||''));var src=new URLSearchParams(location.search).get('src');if(src)lines.push('どこから：'+src);if(fd.get('紹介コード'))lines.push('紹介コード：'+fd.get('紹介コード'));
-  location.href='mailto:kit@d-spa.jp?subject='+encodeURIComponent('投稿キット モニター申込（'+fd.get('店名')+'）')+'&body='+encodeURIComponent(lines.join('\n'));
+  e.preventDefault();var b=body();
+  location.href='mailto:kit@d-spa.jp?subject='+encodeURIComponent(b.subject)+'&body='+encodeURIComponent(b.text);
+});
+document.getElementById('copy').addEventListener('click',function(){
+  var f=document.getElementById('f');if(!f.reportValidity())return;var b=body(),t='宛先：kit@d-spa.jp\n件名：'+b.subject+'\n\n'+b.text;
+  var done=function(){document.getElementById('copied').hidden=false};
+  if(navigator.clipboard)navigator.clipboard.writeText(t).then(done,function(){prompt('この内容をコピーしてください',t)});else prompt('この内容をコピーしてください',t);
 });
 </script>
 </body>
